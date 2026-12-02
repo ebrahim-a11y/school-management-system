@@ -1,0 +1,26 @@
+# Operating System files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE and Editor files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+
+# User-uploaded files (keep empty upload directories tracked)
+uploads/*/*
+!uploads/*/.gitkeep
+!.gitkeep
+
+# Temporary database backups
+database/*backup*.sql
+
