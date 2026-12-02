@@ -256,5 +256,4 @@ School management system/
 ## 📜 License & Credits
 
 Developed as a modern Web Programming semester project. Open for educational and institutional usage.
-#   s c h o o l - m a n a g e m e n t - s y s t e m  
- 
+#
